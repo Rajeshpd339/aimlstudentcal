@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="color: red;"> Calculators </h1>
+    <p style="color: darkblue; font-weight: bold;" >This Calculators made me first Students </p>
+    Number-1:<input type="text" id="d1"><br><br>
+    Number-2:<input type="text" id="d2"><br><br>
+    <button type="button" onclick="add()">+</button>
+    <button type="button" onclick="sub()">-</button>
+    <button type="button" onclick="mul()">*</button>
+    <button type="button" onclick="rem()">%</button>
+    <button type="button" onclick="div()">/</button>
+    <button type="button" onclick="pow()">pow</button>
+    <br><br>
+    Result:<input type="text" id="res">
+    <script>
+        function add(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let sum=n1+n2
+            document.getElementById("res").value=sum
+            document.getElementById("d1").value=" "
+            document.getElementById("d2").value=" "    
+
+        }
+
+            function sub(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let sub=n1-n2
+            document.getElementById("res").value=sub
+            document.getElementById("d1").value=" " 
+            document.getElementById("d2").value=" "    
+
+        }
+            function mul(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let mul=n1*n2
+            document.getElementById("res").value=mul
+            document.getElementById("d1").value=" " 
+            document.getElementById("d2").value=" "    
+
+        }
+            function rem(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let rem=n1%n2
+            document.getElementById("res").value=rem
+            document.getElementById("d1").value=" " 
+            document.getElementById("d2").value=" "    
+
+        }
+
+
+            function div(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let div=n1/n2
+            document.getElementById("res").value=div
+            document.getElementById("d1").value=" " 
+            document.getElementById("d2").value=" "    
+
+        }
+
+
+               function pow(){
+            let n1=Number(document.getElementById("d1").value)
+            let n2=Number(document.getElementById("d2").value)
+            let pow=Math.pow(n1,n2)
+            document.getElementById("res").value=pow
+            document.getElementById("d1").value=" " 
+            document.getElementById("d2").value=" "    
+
+        }
+
+
+       
+
+
+       
+
+    </script>
+    
+</body>
+</html>
